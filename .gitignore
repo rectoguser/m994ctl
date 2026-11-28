@@ -1,0 +1,10 @@
+/target/
+/pkg/
+*.pkg.tar.zst
+SHA256SUMS.txt
+*.exe
+*.dll
+*.ini
+*.xml
+*.txt
+.DS_Store
